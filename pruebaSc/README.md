@@ -1,16 +1,25 @@
-# React + Vite
+Sección 3 — Code Review: detecta los problemas 
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+3.1 Fragmento A — Cálculo de mora
+Bug funcional, Aplicar en el valor diff valor absoluto para que el valor sea positivo
+y al realizar la diferencia aunque la fecha de vencimiento sea mayor a la 
+fecha actual el calculo de los dias no saldrá como negativo 
 
-Currently, two official plugins are available:
+3.2 Fragmento B — Registro de pago
+Bug funcional, La estructura de código para registrar pago se guarda en una variable 
+lo cual se podría mejorar utilizando funciones 
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-## React Compiler
+3.3 Fragmento C — API de historial (React + Node) 
+1.Bug funcional, Cuando se carga la página no tiene un pageload que permita que si en el historial 
+el cliente no tiene creditos se muestre el contenido vacio también que deberia de 
+cargarse la información en un gridview y no como un h1 
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+2.Bug Seguridad,  trabajar con token de acceso 
 
-## Expanding the Oxlint configuration
+3. bueg de seguridad, las contraseñas no deberian de aparecer en los logs como recomedación 
+evaluar de mejor manera el rendimiento del programdor "junior"
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+3.4 Fragmento D — Hook de React
+Bug funcional, Implemente la logica de filtrado en un endpoint que consulte a la base de datos 
+
