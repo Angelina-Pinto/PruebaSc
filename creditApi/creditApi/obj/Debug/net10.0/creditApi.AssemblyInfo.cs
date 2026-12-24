@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("creditApi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+df4a3f5f81bc50dc58cbed30ac6f6be905a4ce29")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+48d47d31f4a6f8f979de843eea8d08e33a6a2128")]
 [assembly: System.Reflection.AssemblyProductAttribute("creditApi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("creditApi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -18,7 +18,7 @@ cargarse la información en un gridview y no como un h1
 2.Bug Seguridad,  trabajar con token de acceso 
 
 3. bueg de seguridad, las contraseñas no deberian de aparecer en los logs como recomedación 
-evaluar de mejor manera el rendimiento del programdor "junior"
+
 
 3.4 Fragmento D — Hook de React
 Bug funcional, Implemente la logica de filtrado en un endpoint que consulte a la base de datos 
